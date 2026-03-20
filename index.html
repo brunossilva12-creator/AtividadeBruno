@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade HTML</title>
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <h1>
+            Site feito para atividade buscando por os conhecimentos em prática, meio ambiente e técnologia.
+        </h1>
+        <p>
+            Atividade HTML baseada na aula anterior, criação de site a partir da proposta enviada, tema: Meio ambiente.
+        </p>
+        <div class="cabecalho-menu">
+            <img src="./img/Ambiente.jpg" alt="Lógica e programação" class="cabecalho-menu-img">
+            <nav class="menu">
+                <a href="dados.html">Dados</a>
+                <a href="conclusoes.html">Conclusões</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <section>
+            <h2 class="subtitulo">
+                Este site tem a temática de preservação ambiental e como o uso da técnologia pode ajudar ou prejudicar
+            </h2>
+            <p>
+                Algumas perguntas dados e conclusões acima, buscando informar sobre o assunto
+            </p>
+        </section>
+        <section class="container-secoes">
+            <h2>
+                Pergunta 1: Você acha que a técnologia influencia no meio ambiente, negativamente ou positivamente
+            </h2>
+            <form>
+                <input type="radio" name="pergunta1" id="p1a">
+                <label for="p1a">Muito negativa, pouco positiva</label><br>
+
+                <input type="radio" name="pergunta1" id="p1b">
+                <label for="p1b">Muito positiva, pouco negativa</label><br>
+
+                <input type="radio" name="pergunta1" id="p1c">
+                <label for="p1c">Meio termo</label><br>
+            </form>
+        </section>
+        <section class="container-secoes">
+            <h2>Pergunta 2: Como pensa da técnologia no meio ambiente? Justifique sua resposta</h2>
+            <form>
+                <input type="text" name="pergunta2" id="p2" placeholder="Digite sua resposta...">
+            </form>
+        </section>
+    </main>
+    <footer class="rodape">
+        <p>
+            &copy Preservação ambiental e uso da técnologia, todos os direitos reservados
+        </p>
+        <p>
+            Para conhecer mais sobre mim <a href="https://brunossilva12-creator.github.io/portif-lio/" class="footer-link">clique aqui</a>
+        </p>
+    </footer>
+</body>
+</html>

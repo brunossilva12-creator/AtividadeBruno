@@ -1,0 +1,100 @@
+*{
+    margin: 10px;
+    padding: 5px;
+}
+
+body{
+    background-color: bisque;
+    color: green;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 400;
+}
+
+.cabecalho{
+    padding: 20 0 0px;
+    background-color: black;
+    text-align: center;
+}
+
+.cabecalho-menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding: 5px;
+    background-color: beige;
+}
+
+.cabecalho-menu-img{
+    width: 100px;
+    height: auto;
+}
+
+.menu{
+    margin: auto;
+}
+
+.menu a{
+    padding: 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.menu a:hover{
+    background-color: darkblue;
+    color: black;
+    border-radius: 80px;
+    transition: 350ms ease;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.container-secoes{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.subtitulo{
+    color: green;
+    font-size: 15px;
+}
+
+.rodape{
+    background-color: black;
+    color: beige;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-link{
+    color: yellow;
+    text-decoration: none;
+}
+
+.footer-link:hover{
+    text-decoration: underline;
+}
+
+input[type="radio"]{
+    accent-color: darkgreen; ;
+}
+
+input[type="text"]{
+    width: 100%;
+    padding: 7px;
+    border: solid 2px burlywood;
+    border-radius: 5px;
+    outline: none;
+    background-color: transparent;
+}
+
+input::placeholder{
+    color: burlywood;
+}

@@ -1,0 +1,22 @@
+@import url('style.css');
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead{
+    background-color: yellow;
+    color: green;
+}
+
+td{
+    color: green;
+    text-align: center;
+    padding: 15px;
+}
+tfoot{
+    background-color: black;
+}
+tfoot td{
+    color: beige;
+}
